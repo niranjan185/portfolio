@@ -10,7 +10,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/niranjan-reddy-vennapusa-b76140343/",
   leetcode: "https://leetcode.com/u/Niranjan_reddy1/",
   resume: "/Vennapusa_Niranjan_Reddy_Resume.pdf",
-  avatar: "/avatar.png",
+  avatar: "/avatar.jpeg",
   location: "Tirupati, Andhra Pradesh, India",
   bio: "I'm a Full Stack Developer and Computer Science undergraduate at Mohan Babu University (CGPA 9.35). I design and build complete web applications — crafting responsive, user-friendly frontends with React and Bootstrap, and powering them with robust backends using Node.js, Spring Boot, and PHP. I care about clean code, real-world usability, and shipping things that work.",
 };
