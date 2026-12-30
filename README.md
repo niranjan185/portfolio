@@ -1,16 +1,18 @@
-# React + Vite
+# Niranjan Reddy Vennapusa | Developer portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React and Vite portfolio covering my projects, education, skills and achievements.
 
-Currently, two official plugins are available:
+## Update the site
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Edit [portfolio data](src/data/portfolio.js) to change the content. The [components](src/components) render individual sections, and [App.jsx](src/App.jsx) controls their order. When replacing the résumé, check the download link in the hero section.
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+With Node.js and npm installed, run these commands from the repository root.
 
-## Expanding the ESLint configuration
+```sh
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open the local URL printed in the terminal. Run `npm run lint` to check the source and `npm run build` to create a production build.
